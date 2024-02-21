@@ -18,4 +18,18 @@ Installing Docker-Compose
 * sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose,  * downloads docker-compose and saves the executable file
 * sudo chmod +x /usr/local/bin/docker-compose, sets permissions that allows for docker-compose to be executable
 
+Install Firewall-cmd and configure
+* sudo apt install firewalld
+* sudo firewall-cmd --permanent --add-port=49153/tcp
+* sudo firewall-cmd --reload
+
+Docker web application
+* start training/webapp by running sudo docker run -d -P training/webapp
+*open firewall with the port that shows up
+
+https://www.hostinger.com/tutorials/run-docker-wordpress
+
+
+
+
 
