@@ -37,5 +37,8 @@ Docker Wordpress Install
 * navigate to hostname and port to setup wordpress
 
 
-
+Common Docker commands
+* docker run -d -P (program), used to run a program in a docker container, using -d to run it in the background, and -P to publish a port for that program to run on
+* docker ps, shows what docker images are running
+* docker image, shows what images are installed
 
