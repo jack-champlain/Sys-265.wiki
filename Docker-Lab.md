@@ -27,8 +27,14 @@ Docker web application
 * start training/webapp by running sudo docker run -d -P training/webapp
 *open firewall with the port that shows up
 
-https://www.hostinger.com/tutorials/run-docker-wordpress
 
+
+Docker Wordpress Install
+* Create a new directory named wordpress
+* next cd into that directory and create a new file named, docker-compose.yml
+* look up documentation, (have a screenshot of the file)
+* make sure to use docker run -d -P wordpress
+* navigate to hostname and port to setup wordpress
 
 
 
