@@ -7,6 +7,7 @@ I used postgresql, which is an open source container in conjunction with Pgadmin
 
 **configuring the docker-compose.yml**
 **insert/copy this into your newly created docker-compose.yml file**
+```
 version: "3.8"
 services:
   db:
@@ -35,7 +36,7 @@ services:
 volumes:
   local_pgdata:
   pgadmin-data:
-
+```
 
 Make sure to change the variables such as username, passwd, etc
 
