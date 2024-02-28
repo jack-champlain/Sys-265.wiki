@@ -47,7 +47,7 @@ Make sure to change the variables such as username, passwd, etc
 * go to connection and add the hostname/address, port, user which was set in config file and the password
 
 
-***Create tables in Postgresql using PGAdmin**
+**Create tables in Postgresql using PGAdmin**
 * right click on the name of your database in PGAdmin
 * go to query tool
 * use the syntax shown in sources
