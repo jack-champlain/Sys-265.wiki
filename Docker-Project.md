@@ -41,10 +41,7 @@ volumes:
 Make sure to change the variables such as username, passwd, etc
 
 **Run and access the database through pgadmin**
-After you edit the docker-compose.yml, run docker-compose up -d to run the config file which installs and configs pgadmin and postgresql
-
-navigate to hostname:port on a different system and sign in using the password and email inserted into the config file
-
-when you've signed in to pgadmin, right click on server and register
-
-go to connection and add the hostname/address, port, user which was set in config file and the password
+* After you edit the docker-compose.yml, run docker-compose up -d to run the config file which installs and configs pgadmin and postgresql
+* navigate to hostname:port on a different system and sign in using the password and email inserted into the config file
+* when you've signed in to pgadmin, right click on server and register
+* go to connection and add the hostname/address, port, user which was set in config file and the password
