@@ -52,9 +52,10 @@ Make sure to change the variables such as username, passwd, etc
 * go to query tool
 * use the syntax shown in sources
 * use the command to show the table
+```
 SELECT *
 FROM (table name);
-
+```
 
 
 
