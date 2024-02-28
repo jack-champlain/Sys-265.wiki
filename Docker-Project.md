@@ -45,3 +45,25 @@ Make sure to change the variables such as username, passwd, etc
 * navigate to hostname:port on a different system and sign in using the password and email inserted into the config file
 * when you've signed in to pgadmin, right click on server and register
 * go to connection and add the hostname/address, port, user which was set in config file and the password
+
+
+***Create tables in Postgresql using PGAdmin**
+* right click on the name of your database in PGAdmin
+* go to query tool
+* use the syntax shown in sources
+* use the command to show the table
+SELECT *
+FROM (table name);
+
+
+
+
+
+
+
+
+
+**Sources**
+https://www.youtube.com/watch?v=DD7lYSc4EsY @ 12:13 for table creation syntax
+https://www.youtube.com/watch?v=DD7lYSc4EsY @ 27:16 for table content manipulation
+https://medium.com/@vishal.sharma./run-postgresql-and-pgadmin-using-docker-compose-34120618bcf9
