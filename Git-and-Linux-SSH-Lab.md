@@ -36,12 +36,14 @@
 * git pull
 * create new directories in Sys-265 using: mkdir -p linux/{public-keys,centos7}
 * nano centos7/secure-ssh.sh and add code
+```
 #secure-ssh.sh
 #author jack-champlain
 #creates a new ssh user using $1 parameter
 #adds a public key from the local repo or curled from the remote repo
 #removes a roots ability to ssh in
 echo "ALL YOUR CODE GOES HERE"
+```
 * save and change permission using chmod +x centos7/secure-ssh.sh
 * run git config user.name and user.email
 * change url using above command and token
@@ -51,3 +53,26 @@ echo "ALL YOUR CODE GOES HERE"
 * save in default
 * cd into that saved key directory and cp the id_rsa.pub to the public-keys directory
 * add, commit, push
+
+**Docker01 passwordless login**
+* back on docker01. git pull for the new changes
+* run sudo useradd -m -d /home/sys265 -s /bin/bash sys265
+* sudo mkdir /home/sys265/.ssh
+* sudo cp Sys-265/linux/public-keys/id_rsa.pub /home/sys265/.ssh/authorized_keys
+* sudo chmod 700 /home/sys265/.ssh/authorized_keys
+* sudo chmod 600 /home/sys265/.ssh/authorized_keys
+* sudo chown -R sys265:sys265 /home/sys265/.ssh
+* go to web01 and ssh using sys265
+**Run a script doing the same thing**
+* cd home and create a directory called in this case SYS265
+* nano into Sys-265/linux/centos7/secure-ssh.sh
+* add this:
+```
+sudo useradd -m -d /home/SYS265 -s /bin/bash testinguser
+sudo mkdir /home/SYS265/.ssh
+sudo cp  /home/admin/Sys-265/linux/public-keys/id_rsa.pub /home/SYS265/.ssh/authorized_keys
+sudo chmod 700 /home/sys265/.ssh/authorized_keys
+sudo chown -R testinguser:testinguser /home/SYS265/.ssh
+```
+* run this using sudo bash secure-ssh.sh
+* go back into web01 and ssh using testinguser(the user created) 
