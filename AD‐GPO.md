@@ -2,7 +2,7 @@
 * go to ad users and computers, and right click and go to to view and advanced features
 * then find the thing's path you are looking for, right click and go to properties and go to attribute viewer, and find the distinguished name
 
-**create new ou in powershell*
+**create new ou in powershell**
 * powershell into, right click ad01 and open a powershell window
 * run, New-ADOrganizationalUnit -Name "name of new ou"
 **delete OU**
