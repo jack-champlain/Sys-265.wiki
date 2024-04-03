@@ -29,3 +29,8 @@
 * then run, dir \\\dfs01-jack\dfs2\
 * run then, echo "testfile ds2" > \\\dfs02-jack\dfs2\dfs2.txt
 
+**Create new namespace in DFS Management**
+* after adding dfs management tools and dfs replication and dfs namespace to mgmt and replication to dfs01 and 02 go to tools and DFS Management on mgmt01
+*create new namespace with server being mgmt01-jack
+* name the namespace dfsshare and edit settings, giving all users read and write
+* finish creating the namespace
