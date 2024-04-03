@@ -4,7 +4,7 @@
 * set DNS server to 10.0.5.5 and default gateway at 10.0.5.2
 * and change hostname to hostname
 
-** add records to dns **
+**add records to dns **
 * go to server manager and dns
 * go to add new ptr record in forward lookup zone for both vms
 
