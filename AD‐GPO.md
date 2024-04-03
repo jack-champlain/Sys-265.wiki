@@ -5,8 +5,10 @@
 **create new ou in powershell**
 * powershell into, right click ad01 and open a powershell window
 * run, New-ADOrganizationalUnit -Name "name of new ou"
+
 **delete OU**
 * run, Remove-ADOrganizationalUnit -Identity "path of ou"
+
 **move things into ou**
 * run command, Move AD-Object -Identity "location of what thing you are trying to move" -TargetPath "location where you are trying to move stuff to"
 
