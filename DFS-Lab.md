@@ -24,8 +24,8 @@
 * add permission so domain admins have full control and everyone has read only
 
 **access and add files to those new shares**
-* go to wks01 and run, dir \\dfs01-jack\dfs1\
-* run then, echo "testfile ds1" > \\dfs01-jack\dfs1\dfs1.txt
-* then run, dir \\dfs01-jack\dfs2\
-* run then, echo "testfile ds2" > \\dfs02-jack\dfs2\dfs2.txt
+* go to wks01 and run, dir \\\dfs01-jack\dfs1\
+* run then, echo "testfile ds1" > \\\dfs01-jack\dfs1\dfs1.txt
+* then run, dir \\\dfs01-jack\dfs2\
+* run then, echo "testfile ds2" > \\\dfs02-jack\dfs2\dfs2.txt
 
