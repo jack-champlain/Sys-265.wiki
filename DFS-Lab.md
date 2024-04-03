@@ -15,3 +15,17 @@
 **add servers to server manager**
 * right click on servers and add new server, enter and then add dfs01 and 02 as active directory
 
+**install file system role**
+* right click on dfs01 and 02 and add roles and features and add file and iscsi in roles
+
+**create shares**
+* right click on dfs01 and 02 and go to computer management
+* add new share and name it dfs1 and dfs2
+* add permission so domain admins have full control and everyone has read only
+
+**access and add files to those new shares**
+* go to wks01 and run, dir \\dfs01-jack\dfs1\
+* run then, echo "testfile ds1" > \\dfs01-jack\dfs1\dfs1.txt
+* then run, dir \\dfs01-jack\dfs2\
+* run then, echo "testfile ds2" > \\dfs02-jack\dfs2\dfs2.txt
+
