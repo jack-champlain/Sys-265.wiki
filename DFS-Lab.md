@@ -34,3 +34,12 @@
 *create new namespace with server being mgmt01-jack
 * name the namespace dfsshare and edit settings, giving all users read and write
 * finish creating the namespace
+
+**Create folder in DFS Namespace**
+* go to DFS Management
+* go to the dfsshare and click create new folder
+* name it SYS265 and add \\dfs01-jack\dfs1 and \\dfs02-jack\dfs2
+* yes create a replication group
+* make sure that the folder name is SYS265 and the group name is jack.local\dfsshare\SYS265
+* add both dfs01 and 02
+* make the primary member DFS01-jack and full mesh, everything should be green
